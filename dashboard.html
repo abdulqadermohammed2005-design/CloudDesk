@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudDesk | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>CloudDesk</h2>
+
+    <nav>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="#tasks">My Tasks</a>
+        <a href="#statistics">Statistics</a>
+    </nav>
+
+    <button id="logoutBtn">Logout</button>
+</div>
+
+<main class="main-content">
+
+    <header>
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome to your workspace!</p>
+        </div>
+        <span id="userEmail"></span>
+    </header>
+
+    <section class="stats" id="statistics">
+
+        <div class="stat-card">
+            <h3>Total Tasks</h3>
+            <h2 id="totalTasks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending</h3>
+            <h2 id="pendingTasks">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed</h3>
+            <h2 id="completedTasks">0</h2>
+        </div>
+
+    </section>
+
+    <section class="tasks-section" id="tasks">
+
+        <div class="tasks-header">
+            <h2>My Tasks</h2>
+            <button id="addTaskBtn">+ Add Task</button>
+        </div>
+
+        <div id="taskList">
+            <p>No tasks yet.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
